@@ -1,0 +1,142 @@
+[
+  {
+    "nombre": "NOMBRE",
+    "telefono": "TELEFONO",
+    "email": "EMAIL",
+    "categoria": "CATEGORIA",
+    "favorito": false
+  },
+  {
+    "nombre": "Steven Preciado",
+    "telefono": "0995672813",
+    "email": "1@gmail.com",
+    "categoria": "Familia",
+    "favorito": false
+  },
+  {
+    "nombre": "3",
+    "telefono": "e",
+    "email": "e",
+    "categoria": "Amigos",
+    "favorito": false
+  },
+  {
+    "nombre": "3",
+    "telefono": "e",
+    "email": "e",
+    "categoria": "Amigos",
+    "favorito": false
+  },
+  {
+    "nombre": "kennya Baquero",
+    "telefono": "0999900042",
+    "email": "2@gmail.com",
+    "categoria": "Amigos",
+    "favorito": false
+  },
+  {
+    "nombre": "kevin ganchozo",
+    "telefono": "0965478146",
+    "email": "3@gmail.com",
+    "categoria": "Trabajo",
+    "favorito": false
+  },
+  {
+    "nombre": "NOMBRE",
+    "telefono": "TELEFONO",
+    "email": "EMAIL",
+    "categoria": "Familia",
+    "favorito": true
+  },
+  {
+    "nombre": "Maritza Ganchozo",
+    "telefono": "09657846413",
+    "email": "4@gmail.com",
+    "categoria": "Familia",
+    "favorito": false
+  },
+  {
+    "nombre": "welington Torres",
+    "telefono": "0987564217",
+    "email": "w@gmail.com",
+    "categoria": "Familia",
+    "favorito": true
+  },
+  {
+    "nombre": "ii",
+    "telefono": "ui",
+    "email": "iu",
+    "categoria": "Trabajo",
+    "favorito": false
+  },
+  {
+    "nombre": "Steven Ganchzo",
+    "telefono": "0995678416",
+    "email": "s@gmail.com",
+    "categoria": "Amigos",
+    "favorito": true
+  },
+  {
+    "nombre": "kevin Torres",
+    "telefono": "0984571345",
+    "email": "k@gmail.com",
+    "categoria": "Trabajo",
+    "favorito": true
+  },
+  {
+    "nombre": "Maritza floricelda",
+    "telefono": "0984571345",
+    "email": "m@gamil.com",
+    "categoria": "Familia",
+    "favorito": true
+  },
+  {
+    "nombre": "juan perez",
+    "telefono": "09888888",
+    "email": "z@gmail.com",
+    "categoria": "Amigos",
+    "favorito": false
+  },
+  {
+    "nombre": "steven",
+    "telefono": "099",
+    "email": "steven",
+    "categoria": "Amigos",
+    "favorito": false
+  },
+  {
+    "nombre": "kev",
+    "telefono": "088",
+    "email": "kev",
+    "categoria": "Trabajo",
+    "favorito": false
+  },
+  {
+    "nombre": "kevin",
+    "telefono": "0998",
+    "email": "kevin",
+    "categoria": "Familia",
+    "favorito": false
+  },
+  {
+    "nombre": "stevenp",
+    "telefono": "099",
+    "email": "stevenp",
+    "categoria": "Familia",
+    "favorito": false
+  },
+  {
+    "nombre": "kevinp",
+    "telefono": "099",
+    "email": "kevinp",
+    "categoria": "Amigos",
+    "favorito": false
+  },
+  {
+    "nombre": "d",
+    "telefono": "w",
+    "email": "q",
+    "categoria": "Familia",
+    "favorito": false
+  }
+]
